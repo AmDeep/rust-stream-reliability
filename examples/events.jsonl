@@ -1,0 +1,5 @@
+{"occurred_at_ms":61000,"tenant":"payments","metric":"latency_ms","value":82.4}
+{"occurred_at_ms":72000,"tenant":"payments","metric":"latency_ms","value":95.0}
+{"occurred_at_ms":62000,"tenant":"payments","metric":"requests","value":1}
+{"occurred_at_ms":121000,"tenant":"search","metric":"latency_ms","value":41.2}
+
